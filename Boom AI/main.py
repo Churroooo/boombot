@@ -15,7 +15,7 @@ module.'''
 bot = commands.Bot(command_prefix='?!', description=description, intents=intents)
 client = discord.Client(intents=intents)
 
-TOKEN = "MTMzMzA5Mzg3MTkwMjc4NTU3Nw.GLZxyu.SUYbhXji-MCnmBeEiY3coOU4p5Uw9GqUxmOCWU"
+TOKEN = ""
 
 @client.event
 async def on_ready():
@@ -137,5 +137,6 @@ async def spam_check(ctx, *, message: str):
     resultado = clasificar_mensaje(message)
     if resultado == "SPAM":
         await ctx.reply("⚠️ Este mensaje parece ser spam.")
+
 
 bot.run(TOKEN)
